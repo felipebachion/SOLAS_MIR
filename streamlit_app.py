@@ -60,7 +60,7 @@ def logo_path(filename):
 
 
 def render_header():
-    left_logo, right_logo = st.columns([1, 3, 1])
+    left_logo, _,right_logo = st.columns([1, 3, 1])
     left_path = logo_path("logo.png")
     right_path = logo_path("logo_right.png")
 
